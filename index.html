@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Responsive Background Hero</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="logo">MySite</div>
+		<nav class="nav">
+			<a href="#">Home</a>
+			<a href="#features">Features</a>
+			<a href="#contact">Contact</a>
+		</nav>
+	</header>
+
+	<main>
+		<section class="hero" aria-label="Hero">
+			<div class="container">
+				<div class="hero-content">
+					<h1>Beautiful, Responsive Background Hero</h1>
+					<p>Build fast, mobile-friendly pages with a full-bleed background image that scales elegantly across devices.</p>
+					<div class="buttons">
+						<a class="btn btn-primary" href="#features">Get Started</a>
+						<a class="btn btn-ghost" href="#contact">Learn More</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="features" class="features">
+			<div class="grid">
+				<div class="card">
+					<h3>Responsive Layout</h3>
+					<p>Uses flexible grids and fluid type so your layout adapts smoothly to every screen size.</p>
+				</div>
+				<div class="card">
+					<h3>Accessible</h3>
+					<p>Semantic markup and clear contrast make the page easier to navigate for everyone.</p>
+				</div>
+				<div class="card">
+					<h3>Fast & Minimal</h3>
+					<p>A single HTML file with small CSS keeps load times low and maintenance simple.</p>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" style="padding:2rem 1rem;">
+			<div style="max-width:720px;margin:0 auto;color:rgba(255,255,255,0.85);">
+				<h2 style="margin-top:0">Contact</h2>
+				<p>Try editing this template: change the background image URL, update colors, or add your content.</p>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">© <span id="year"></span> MySite — Responsive demo</footer>
+
+	<script>
+		document.getElementById('year').textContent = new Date().getFullYear();
+	</script>
+</body>
+</html>
